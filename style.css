@@ -1,0 +1,277 @@
+/* ============================================
+   KLEUREN EN BASISWAARDEN
+   Pas hier de kleuren aan, dan verandert de hele site mee.
+   ============================================ */
+:root {
+  --achtergrond: #faf7f2;
+  --kaart: #ffffff;
+  --tekst: #1f2a2e;
+  --tekst-zacht: #5b6a70;
+  --accent: #1f7a6d;        /* hoofdkleur: knoppen en links */
+  --accent-licht: #dcefeb;
+  --rand: #e6e0d6;
+  --breedte: 960px;          /* maximale breedte van de inhoud */
+}
+
+/* ============================================
+   ALGEMEEN
+   ============================================ */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;   /* zacht scrollen als je in het menu klikt */
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--tekst);
+  background: var(--achtergrond);
+}
+
+h1, h2, h3 {
+  font-family: "Fraunces", Georgia, serif;
+  line-height: 1.15;
+  margin: 0 0 0.5em;
+}
+
+a {
+  color: var(--accent);
+}
+
+main {
+  max-width: var(--breedte);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ============================================
+   MENU
+   ============================================ */
+.menu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: rgba(250, 247, 242, 0.9);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rand);
+}
+
+.logo {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--tekst);
+}
+
+.menu nav a {
+  margin-left: 24px;
+  text-decoration: none;
+  color: var(--tekst-zacht);
+  font-weight: 500;
+}
+
+.menu nav a:hover {
+  color: var(--accent);
+}
+
+/* ============================================
+   INTRODUCTIE
+   ============================================ */
+.intro {
+  padding: 120px 0 100px;
+}
+
+.klein-label {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+}
+
+.intro h1 {
+  font-size: clamp(2.8rem, 8vw, 5rem);
+}
+
+.ondertitel {
+  max-width: 560px;
+  font-size: 1.2rem;
+  color: var(--tekst-zacht);
+  margin: 0 0 32px;
+}
+
+/* ============================================
+   KNOPPEN
+   ============================================ */
+.knop {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.15s, background 0.15s;
+}
+
+.knop:hover {
+  transform: translateY(-2px);
+  background: #186357;
+}
+
+.knop-licht {
+  background: var(--accent-licht);
+  color: var(--accent);
+}
+
+.knop-licht:hover {
+  background: #c8e5df;
+}
+
+/* ============================================
+   BLOKKEN (Over mij, Projecten, Contact)
+   ============================================ */
+.blok {
+  padding: 72px 0;
+  border-top: 1px solid var(--rand);
+  scroll-margin-top: 60px;   /* zodat het menu de titel niet bedekt */
+}
+
+.blok h2 {
+  font-size: 2rem;
+  margin-bottom: 32px;
+}
+
+/* Over mij */
+.over-mij-inhoud {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.foto {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: var(--accent-licht);
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 3rem;
+  object-fit: cover;
+}
+
+.over-mij-inhoud p {
+  margin-top: 0;
+}
+
+.labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+}
+
+.labels li {
+  padding: 4px 14px;
+  border: 1px solid var(--rand);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  background: var(--kaart);
+}
+
+/* Projecten */
+.kaarten {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.kaart {
+  background: var(--kaart);
+  border: 1px solid var(--rand);
+  border-radius: 16px;
+  padding: 28px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.kaart:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(31, 42, 46, 0.08);
+}
+
+.icoon {
+  font-size: 2rem;
+}
+
+.kaart h3 {
+  margin-top: 12px;
+  font-size: 1.3rem;
+}
+
+.kaart p {
+  color: var(--tekst-zacht);
+}
+
+.kaart a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Contact */
+.contact-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+/* ============================================
+   ONDERKANT
+   ============================================ */
+footer {
+  text-align: center;
+  padding: 40px 24px;
+  color: var(--tekst-zacht);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--rand);
+}
+
+/* ============================================
+   TELEFOON (schermen smaller dan 640 pixels)
+   ============================================ */
+@media (max-width: 640px) {
+  .menu nav a {
+    margin-left: 14px;
+    font-size: 0.9rem;
+  }
+
+  .intro {
+    padding: 72px 0 64px;
+  }
+
+  .over-mij-inhoud {
+    grid-template-columns: 1fr;
+  }
+
+  .foto {
+    width: 120px;
+    height: 120px;
+    font-size: 2rem;
+  }
+}

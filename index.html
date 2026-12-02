@@ -1,4 +1,121 @@
-# de hoofd pagina . 
-title: RoadtoGoat
-description: Ik ben een 21 jarige jongen die wil leren coderen. hierbij mijn begin. 
-video: https://www.youtube.com/watch?v=rz1B4B2yBZY
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <!-- Basisinstellingen: tekenset en goede weergave op telefoons -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- De titel die je in het tabblad van je browser ziet -->
+  <title>Jouw Naam</title>
+  <meta name="description" content="De persoonlijke website van Jouw Naam.">
+
+  <!-- Lettertypes van Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Koppeling naar het bestand met alle opmaak -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MENU BOVENAAN ===== -->
+  <header class="menu">
+    <a class="logo" href="#top">JN</a>
+    <nav>
+      <a href="#over-mij">Over mij</a>
+      <a href="#projecten">Projecten</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== INTRODUCTIE ===== -->
+    <section class="intro">
+      <p class="klein-label">Hoi, ik ben</p>
+      <h1>Jouw Naam</h1>
+      <p class="ondertitel">
+        Schrijf hier in één zin wie je bent. Bijvoorbeeld wat je studeert,
+        wat je doet of waar je enthousiast van wordt.
+      </p>
+      <a class="knop" href="#projecten">Bekijk mijn projecten</a>
+    </section>
+
+    <!-- ===== OVER MIJ ===== -->
+    <section id="over-mij" class="blok">
+      <h2>Over mij</h2>
+      <div class="over-mij-inhoud">
+        <!-- Vervang de letters door een foto: <img src="foto.jpg" alt="Foto van mij"> -->
+        <div class="foto">JN</div>
+        <div>
+          <p>
+            Vertel hier iets meer over jezelf. Waar kom je vandaan, wat doe je
+            op dit moment en wat wil je later graag doen?
+          </p>
+          <p>
+            Een tweede alinea kan over je hobby's gaan, of over waarom je deze
+            website hebt gemaakt.
+          </p>
+          <ul class="labels">
+            <li>Interesse 1</li>
+            <li>Interesse 2</li>
+            <li>Interesse 3</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTEN ===== -->
+    <!-- Kopieer een <article> om een project toe te voegen -->
+    <section id="projecten" class="blok">
+      <h2>Projecten</h2>
+      <div class="kaarten">
+
+        <article class="kaart">
+          <span class="icoon">📘</span>
+          <h3>Project één</h3>
+          <p>Een korte beschrijving van wat dit project is en wat je ervan geleerd hebt.</p>
+          <a href="#">Bekijken →</a>
+        </article>
+
+        <article class="kaart">
+          <span class="icoon">🧪</span>
+          <h3>Project twee</h3>
+          <p>Nog een project. Dit kan iets voor school zijn, iets wat je gemaakt hebt of een hobby.</p>
+          <a href="#">Bekijken →</a>
+        </article>
+
+        <article class="kaart">
+          <span class="icoon">✨</span>
+          <h3>Project drie</h3>
+          <p>Nog niets om hier te zetten? Verwijder deze kaart dan gewoon.</p>
+          <a href="#">Bekijken →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="blok contact">
+      <h2>Contact</h2>
+      <p>Wil je iets vragen of samenwerken? Stuur me een bericht.</p>
+      <div class="contact-links">
+        <a class="knop" href="mailto:jouw@email.nl">E-mail</a>
+        <a class="knop knop-licht" href="https://github.com/jouwgebruikersnaam">GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== ONDERKANT ===== -->
+  <footer>
+    <!-- Het jaartal wordt automatisch ingevuld door het scriptje hieronder -->
+    <p>© <span id="jaar"></span> Jouw Naam</p>
+  </footer>
+
+  <script>
+    document.getElementById("jaar").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
